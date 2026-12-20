@@ -1,0 +1,32 @@
+name: Build Mazen football Android APK
+on:
+  workflow_dispatch: {}
+jobs:
+  build-android:
+    name: Build Android APK (development)
+    runs-on: ubuntu-latest
+    env:
+      UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+      UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+      UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+      MAZEN_APK_PATH: build/Android/MazenFootball.apk
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/cache@v4
+        with:
+          path: Library
+          key: Library-Android-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: |
+            Library-Android-
+      - uses: game-ci/unity-builder@v4
+        with:
+          unityVersion: 2022.3.62f1
+          targetPlatform: Android
+          buildMethod: MazenFootball.Editor.ProjectSetup.BuildAndroidApkCI
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MazenFootball-APK
+          path: build/Android/MazenFootball.apk
+          if-no-files-found: error
