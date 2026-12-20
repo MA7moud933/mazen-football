@@ -1,0 +1,834 @@
+{
+  "teams": [
+    {
+      "id": "cairo",
+      "name": "القاهرة",
+      "shortName": "القاهرة",
+      "type": "governorate",
+      "governorate": "القاهرة",
+      "primaryColor": "#D12E2E",
+      "secondaryColor": "#B8F5F5",
+      "pattern": "sash"
+    },
+    {
+      "id": "giza",
+      "name": "الجيزة",
+      "shortName": "الجيزة",
+      "type": "governorate",
+      "governorate": "الجيزة",
+      "primaryColor": "#2E5ED1",
+      "secondaryColor": "#F5E3B8",
+      "pattern": "halves"
+    },
+    {
+      "id": "qalyubia",
+      "name": "القليوبية",
+      "shortName": "القليوبية",
+      "type": "governorate",
+      "governorate": "القليوبية",
+      "primaryColor": "#8DD12E",
+      "secondaryColor": "#D1B8F5",
+      "pattern": "plain"
+    },
+    {
+      "id": "alexandria",
+      "name": "الإسكندرية",
+      "shortName": "الإسكندرية",
+      "type": "governorate",
+      "governorate": "الإسكندرية",
+      "primaryColor": "#D12EBD",
+      "secondaryColor": "#B8F5BF",
+      "pattern": "checker"
+    },
+    {
+      "id": "beheira",
+      "name": "البحيرة",
+      "shortName": "البحيرة",
+      "type": "governorate",
+      "governorate": "البحيرة",
+      "primaryColor": "#2ED1B6",
+      "secondaryColor": "#F5B8C2",
+      "pattern": "hoops"
+    },
+    {
+      "id": "matrouh",
+      "name": "مطروح",
+      "shortName": "مطروح",
+      "type": "governorate",
+      "governorate": "مطروح",
+      "primaryColor": "#D1862E",
+      "secondaryColor": "#B8D4F5",
+      "pattern": "stripes"
+    },
+    {
+      "id": "dakahlia",
+      "name": "الدقهلية",
+      "shortName": "الدقهلية",
+      "type": "governorate",
+      "governorate": "الدقهلية",
+      "primaryColor": "#572ED1",
+      "secondaryColor": "#E6F5B8",
+      "pattern": "sash"
+    },
+    {
+      "id": "damietta",
+      "name": "دمياط",
+      "shortName": "دمياط",
+      "type": "governorate",
+      "governorate": "دمياط",
+      "primaryColor": "#35D12E",
+      "secondaryColor": "#F2B8F5",
+      "pattern": "halves"
+    },
+    {
+      "id": "kafr-el-sheikh",
+      "name": "كفر الشيخ",
+      "shortName": "كفر الشيخ",
+      "type": "governorate",
+      "governorate": "كفر الشيخ",
+      "primaryColor": "#D12E65",
+      "secondaryColor": "#B8F5E0",
+      "pattern": "plain"
+    },
+    {
+      "id": "gharbia",
+      "name": "الغربية",
+      "shortName": "الغربية",
+      "type": "governorate",
+      "governorate": "الغربية",
+      "primaryColor": "#2E94D1",
+      "secondaryColor": "#F5CEB8",
+      "pattern": "checker"
+    },
+    {
+      "id": "menoufia",
+      "name": "المنوفية",
+      "shortName": "المنوفية",
+      "type": "governorate",
+      "governorate": "المنوفية",
+      "primaryColor": "#C4D12E",
+      "secondaryColor": "#BDB8F5",
+      "pattern": "hoops"
+    },
+    {
+      "id": "sharqia",
+      "name": "الشرقية",
+      "shortName": "الشرقية",
+      "type": "governorate",
+      "governorate": "الشرقية",
+      "primaryColor": "#AF2ED1",
+      "secondaryColor": "#C4F5B8",
+      "pattern": "stripes"
+    },
+    {
+      "id": "port-said",
+      "name": "بورسعيد",
+      "shortName": "بورسعيد",
+      "type": "governorate",
+      "governorate": "بورسعيد",
+      "primaryColor": "#2ED17F",
+      "secondaryColor": "#F5B8D6",
+      "pattern": "sash"
+    },
+    {
+      "id": "ismailia",
+      "name": "الإسماعيلية",
+      "shortName": "الإسماعيلية",
+      "type": "governorate",
+      "governorate": "الإسماعيلية",
+      "primaryColor": "#D1502E",
+      "secondaryColor": "#B8E8F5",
+      "pattern": "halves"
+    },
+    {
+      "id": "suez",
+      "name": "السويس",
+      "shortName": "السويس",
+      "type": "governorate",
+      "governorate": "السويس",
+      "primaryColor": "#2E3CD1",
+      "secondaryColor": "#F5F0B8",
+      "pattern": "plain"
+    },
+    {
+      "id": "north-sinai",
+      "name": "شمال سيناء",
+      "shortName": "شمال سيناء",
+      "type": "governorate",
+      "governorate": "شمال سيناء",
+      "primaryColor": "#6BD12E",
+      "secondaryColor": "#DEB8F5",
+      "pattern": "checker"
+    },
+    {
+      "id": "south-sinai",
+      "name": "جنوب سيناء",
+      "shortName": "جنوب سيناء",
+      "type": "governorate",
+      "governorate": "جنوب سيناء",
+      "primaryColor": "#D12E9B",
+      "secondaryColor": "#B8F5CC",
+      "pattern": "hoops"
+    },
+    {
+      "id": "fayoum",
+      "name": "الفيوم",
+      "shortName": "الفيوم",
+      "type": "governorate",
+      "governorate": "الفيوم",
+      "primaryColor": "#2ECBD1",
+      "secondaryColor": "#F5BAB8",
+      "pattern": "stripes"
+    },
+    {
+      "id": "beni-suef",
+      "name": "بني سويف",
+      "shortName": "بني سويف",
+      "type": "governorate",
+      "governorate": "بني سويف",
+      "primaryColor": "#D1A82E",
+      "secondaryColor": "#B8C7F5",
+      "pattern": "sash"
+    },
+    {
+      "id": "minya",
+      "name": "المنيا",
+      "shortName": "المنيا",
+      "type": "governorate",
+      "governorate": "المنيا",
+      "primaryColor": "#782ED1",
+      "secondaryColor": "#D9F5B8",
+      "pattern": "halves"
+    },
+    {
+      "id": "asyut",
+      "name": "أسيوط",
+      "shortName": "أسيوط",
+      "type": "governorate",
+      "governorate": "أسيوط",
+      "primaryColor": "#2ED149",
+      "secondaryColor": "#F5B8EB",
+      "pattern": "plain"
+    },
+    {
+      "id": "sohag",
+      "name": "سوهاج",
+      "shortName": "سوهاج",
+      "type": "governorate",
+      "governorate": "سوهاج",
+      "primaryColor": "#D12E43",
+      "secondaryColor": "#B8F5ED",
+      "pattern": "checker"
+    },
+    {
+      "id": "qena",
+      "name": "قنا",
+      "shortName": "قنا",
+      "type": "governorate",
+      "governorate": "قنا",
+      "primaryColor": "#2E72D1",
+      "secondaryColor": "#F5DBB8",
+      "pattern": "hoops"
+    },
+    {
+      "id": "luxor",
+      "name": "الأقصر",
+      "shortName": "الأقصر",
+      "type": "governorate",
+      "governorate": "الأقصر",
+      "primaryColor": "#A2D12E",
+      "secondaryColor": "#C9B8F5",
+      "pattern": "stripes"
+    },
+    {
+      "id": "aswan",
+      "name": "أسوان",
+      "shortName": "أسوان",
+      "type": "governorate",
+      "governorate": "أسوان",
+      "primaryColor": "#D12ED1",
+      "secondaryColor": "#B8F5B8",
+      "pattern": "sash"
+    },
+    {
+      "id": "red-sea",
+      "name": "البحر الأحمر",
+      "shortName": "البحر الأحمر",
+      "type": "governorate",
+      "governorate": "البحر الأحمر",
+      "primaryColor": "#2ED1A1",
+      "secondaryColor": "#F5B8CA",
+      "pattern": "halves"
+    },
+    {
+      "id": "new-valley",
+      "name": "الوادي الجديد",
+      "shortName": "الوادي الجديد",
+      "type": "governorate",
+      "governorate": "الوادي الجديد",
+      "primaryColor": "#D1712E",
+      "secondaryColor": "#B8DCF5",
+      "pattern": "plain"
+    },
+    {
+      "id": "ain-shams",
+      "name": "عين شمس",
+      "shortName": "عين شمس",
+      "type": "district",
+      "governorate": "القاهرة",
+      "primaryColor": "#422ED1",
+      "secondaryColor": "#EDF5B8",
+      "pattern": "checker"
+    },
+    {
+      "id": "el-marg",
+      "name": "المرج",
+      "shortName": "المرج",
+      "type": "district",
+      "governorate": "القاهرة",
+      "primaryColor": "#4AD12E",
+      "secondaryColor": "#EAB8F5",
+      "pattern": "hoops"
+    },
+    {
+      "id": "imbaba",
+      "name": "إمبابة",
+      "shortName": "إمبابة",
+      "type": "district",
+      "governorate": "الجيزة",
+      "primaryColor": "#D12E79",
+      "secondaryColor": "#B8F5D9",
+      "pattern": "stripes"
+    },
+    {
+      "id": "nahia",
+      "name": "ناهيا",
+      "shortName": "ناهيا",
+      "type": "district",
+      "governorate": "الجيزة",
+      "primaryColor": "#2EA9D1",
+      "secondaryColor": "#F5C7B8",
+      "pattern": "sash"
+    },
+    {
+      "id": "shabramant",
+      "name": "شبرامنت",
+      "shortName": "شبرامنت",
+      "type": "district",
+      "governorate": "الجيزة",
+      "primaryColor": "#D1CA2E",
+      "secondaryColor": "#B8BAF5",
+      "pattern": "halves"
+    },
+    {
+      "id": "abu-el-numrus",
+      "name": "أبو النمرس",
+      "shortName": "أبو النمرس",
+      "type": "district",
+      "governorate": "الجيزة",
+      "primaryColor": "#9A2ED1",
+      "secondaryColor": "#CCF5B8",
+      "pattern": "plain"
+    },
+    {
+      "id": "banha",
+      "name": "بنها",
+      "shortName": "بنها",
+      "type": "district",
+      "governorate": "القليوبية",
+      "primaryColor": "#2ED16A",
+      "secondaryColor": "#F5B8DE",
+      "pattern": "checker"
+    },
+    {
+      "id": "shubra-el-kheima",
+      "name": "شبرا الخيمة",
+      "shortName": "شبرا الخيمة",
+      "type": "district",
+      "governorate": "القليوبية",
+      "primaryColor": "#D13B2E",
+      "secondaryColor": "#B8F0F5",
+      "pattern": "hoops"
+    },
+    {
+      "id": "sidi-bishr",
+      "name": "سيدي بشر",
+      "shortName": "سيدي بشر",
+      "type": "district",
+      "governorate": "الإسكندرية",
+      "primaryColor": "#2E51D1",
+      "secondaryColor": "#F5E8B8",
+      "pattern": "stripes"
+    },
+    {
+      "id": "moharam-bek",
+      "name": "محرم بك",
+      "shortName": "محرم بك",
+      "type": "district",
+      "governorate": "الإسكندرية",
+      "primaryColor": "#80D12E",
+      "secondaryColor": "#D6B8F5",
+      "pattern": "sash"
+    },
+    {
+      "id": "damanhour",
+      "name": "دمنهور",
+      "shortName": "دمنهور",
+      "type": "district",
+      "governorate": "البحيرة",
+      "primaryColor": "#D12EB0",
+      "secondaryColor": "#B8F5C4",
+      "pattern": "halves"
+    },
+    {
+      "id": "kafr-el-dawar",
+      "name": "كفر الدوار",
+      "shortName": "كفر الدوار",
+      "type": "district",
+      "governorate": "البحيرة",
+      "primaryColor": "#2ED1C3",
+      "secondaryColor": "#F5B8BD",
+      "pattern": "plain"
+    },
+    {
+      "id": "el-hamam",
+      "name": "الحمام",
+      "shortName": "الحمام",
+      "type": "district",
+      "governorate": "مطروح",
+      "primaryColor": "#D1932E",
+      "secondaryColor": "#B8CFF5",
+      "pattern": "checker"
+    },
+    {
+      "id": "el-alamein",
+      "name": "العلمين",
+      "shortName": "العلمين",
+      "type": "district",
+      "governorate": "مطروح",
+      "primaryColor": "#642ED1",
+      "secondaryColor": "#E1F5B8",
+      "pattern": "hoops"
+    },
+    {
+      "id": "mansoura",
+      "name": "المنصورة",
+      "shortName": "المنصورة",
+      "type": "district",
+      "governorate": "الدقهلية",
+      "primaryColor": "#2ED134",
+      "secondaryColor": "#F5B8F3",
+      "pattern": "stripes"
+    },
+    {
+      "id": "mit-ghamr",
+      "name": "ميت غمر",
+      "shortName": "ميت غمر",
+      "type": "district",
+      "governorate": "الدقهلية",
+      "primaryColor": "#D12E58",
+      "secondaryColor": "#B8F5E5",
+      "pattern": "sash"
+    },
+    {
+      "id": "faraskur",
+      "name": "فارسكور",
+      "shortName": "فارسكور",
+      "type": "district",
+      "governorate": "دمياط",
+      "primaryColor": "#2E87D1",
+      "secondaryColor": "#F5D3B8",
+      "pattern": "halves"
+    },
+    {
+      "id": "ras-el-bar",
+      "name": "رأس البر",
+      "shortName": "رأس البر",
+      "type": "district",
+      "governorate": "دمياط",
+      "primaryColor": "#B7D12E",
+      "secondaryColor": "#C1B8F5",
+      "pattern": "plain"
+    },
+    {
+      "id": "desouk",
+      "name": "دسوق",
+      "shortName": "دسوق",
+      "type": "district",
+      "governorate": "كفر الشيخ",
+      "primaryColor": "#BC2ED1",
+      "secondaryColor": "#C0F5B8",
+      "pattern": "checker"
+    },
+    {
+      "id": "baltim",
+      "name": "بلطيم",
+      "shortName": "بلطيم",
+      "type": "district",
+      "governorate": "كفر الشيخ",
+      "primaryColor": "#2ED18C",
+      "secondaryColor": "#F5B8D1",
+      "pattern": "hoops"
+    },
+    {
+      "id": "tanta",
+      "name": "طنطا",
+      "shortName": "طنطا",
+      "type": "district",
+      "governorate": "الغربية",
+      "primaryColor": "#D15D2E",
+      "secondaryColor": "#B8E3F5",
+      "pattern": "stripes"
+    },
+    {
+      "id": "mahalla",
+      "name": "المحلة الكبرى",
+      "shortName": "المحلة الكبرى",
+      "type": "district",
+      "governorate": "الغربية",
+      "primaryColor": "#2E2FD1",
+      "secondaryColor": "#F5F4B8",
+      "pattern": "sash"
+    },
+    {
+      "id": "shebin-el-kom",
+      "name": "شبين الكوم",
+      "shortName": "شبين الكوم",
+      "type": "district",
+      "governorate": "المنوفية",
+      "primaryColor": "#5FD12E",
+      "secondaryColor": "#E3B8F5",
+      "pattern": "halves"
+    },
+    {
+      "id": "menouf",
+      "name": "منوف",
+      "shortName": "منوف",
+      "type": "district",
+      "governorate": "المنوفية",
+      "primaryColor": "#D12E8E",
+      "secondaryColor": "#B8F5D1",
+      "pattern": "plain"
+    },
+    {
+      "id": "zagazig",
+      "name": "الزقازيق",
+      "shortName": "الزقازيق",
+      "type": "district",
+      "governorate": "الشرقية",
+      "primaryColor": "#2EBED1",
+      "secondaryColor": "#F5BFB8",
+      "pattern": "checker"
+    },
+    {
+      "id": "tenth-of-ramadan",
+      "name": "العاشر من رمضان",
+      "shortName": "العاشر من رمضان",
+      "type": "district",
+      "governorate": "الشرقية",
+      "primaryColor": "#D1B52E",
+      "secondaryColor": "#B8C2F5",
+      "pattern": "hoops"
+    },
+    {
+      "id": "port-fouad",
+      "name": "بورفؤاد",
+      "shortName": "بورفؤاد",
+      "type": "district",
+      "governorate": "بورسعيد",
+      "primaryColor": "#852ED1",
+      "secondaryColor": "#D4F5B8",
+      "pattern": "stripes"
+    },
+    {
+      "id": "el-zohour",
+      "name": "الزهور",
+      "shortName": "الزهور",
+      "type": "district",
+      "governorate": "بورسعيد",
+      "primaryColor": "#2ED156",
+      "secondaryColor": "#F5B8E6",
+      "pattern": "sash"
+    },
+    {
+      "id": "fayed",
+      "name": "فايد",
+      "shortName": "فايد",
+      "type": "district",
+      "governorate": "الإسماعيلية",
+      "primaryColor": "#D12E36",
+      "secondaryColor": "#B8F5F2",
+      "pattern": "halves"
+    },
+    {
+      "id": "qantara-west",
+      "name": "القنطرة غرب",
+      "shortName": "القنطرة غرب",
+      "type": "district",
+      "governorate": "الإسماعيلية",
+      "primaryColor": "#2E66D1",
+      "secondaryColor": "#F5E0B8",
+      "pattern": "plain"
+    },
+    {
+      "id": "el-arbaeen",
+      "name": "الأربعين",
+      "shortName": "الأربعين",
+      "type": "district",
+      "governorate": "السويس",
+      "primaryColor": "#95D12E",
+      "secondaryColor": "#CEB8F5",
+      "pattern": "checker"
+    },
+    {
+      "id": "faisal",
+      "name": "فيصل",
+      "shortName": "فيصل",
+      "type": "district",
+      "governorate": "السويس",
+      "primaryColor": "#D12EC5",
+      "secondaryColor": "#B8F5BC",
+      "pattern": "hoops"
+    },
+    {
+      "id": "arish",
+      "name": "العريش",
+      "shortName": "العريش",
+      "type": "district",
+      "governorate": "شمال سيناء",
+      "primaryColor": "#2ED1AE",
+      "secondaryColor": "#F5B8C5",
+      "pattern": "stripes"
+    },
+    {
+      "id": "rafah",
+      "name": "رفح",
+      "shortName": "رفح",
+      "type": "district",
+      "governorate": "شمال سيناء",
+      "primaryColor": "#D17E2E",
+      "secondaryColor": "#B8D7F5",
+      "pattern": "sash"
+    },
+    {
+      "id": "sharm-el-sheikh",
+      "name": "شرم الشيخ",
+      "shortName": "شرم الشيخ",
+      "type": "district",
+      "governorate": "جنوب سيناء",
+      "primaryColor": "#4F2ED1",
+      "secondaryColor": "#E9F5B8",
+      "pattern": "halves"
+    },
+    {
+      "id": "dahab",
+      "name": "دهب",
+      "shortName": "دهب",
+      "type": "district",
+      "governorate": "جنوب سيناء",
+      "primaryColor": "#3DD12E",
+      "secondaryColor": "#EFB8F5",
+      "pattern": "plain"
+    },
+    {
+      "id": "sannuris",
+      "name": "سنورس",
+      "shortName": "سنورس",
+      "type": "district",
+      "governorate": "الفيوم",
+      "primaryColor": "#D12E6C",
+      "secondaryColor": "#B8F5DD",
+      "pattern": "checker"
+    },
+    {
+      "id": "itsa",
+      "name": "إطسا",
+      "shortName": "إطسا",
+      "type": "district",
+      "governorate": "الفيوم",
+      "primaryColor": "#2E9CD1",
+      "secondaryColor": "#F5CBB8",
+      "pattern": "hoops"
+    },
+    {
+      "id": "el-wasta",
+      "name": "الواسطى",
+      "shortName": "الواسطى",
+      "type": "district",
+      "governorate": "بني سويف",
+      "primaryColor": "#CCD12E",
+      "secondaryColor": "#BAB8F5",
+      "pattern": "stripes"
+    },
+    {
+      "id": "beba",
+      "name": "ببا",
+      "shortName": "ببا",
+      "type": "district",
+      "governorate": "بني سويف",
+      "primaryColor": "#A72ED1",
+      "secondaryColor": "#C7F5B8",
+      "pattern": "sash"
+    },
+    {
+      "id": "mallawi",
+      "name": "ملوي",
+      "shortName": "ملوي",
+      "type": "district",
+      "governorate": "المنيا",
+      "primaryColor": "#2ED177",
+      "secondaryColor": "#F5B8D9",
+      "pattern": "halves"
+    },
+    {
+      "id": "beni-mazar",
+      "name": "بني مزار",
+      "shortName": "بني مزار",
+      "type": "district",
+      "governorate": "المنيا",
+      "primaryColor": "#D1482E",
+      "secondaryColor": "#B8EBF5",
+      "pattern": "plain"
+    },
+    {
+      "id": "dayrout",
+      "name": "ديروط",
+      "shortName": "ديروط",
+      "type": "district",
+      "governorate": "أسيوط",
+      "primaryColor": "#2E44D1",
+      "secondaryColor": "#F5EDB8",
+      "pattern": "checker"
+    },
+    {
+      "id": "manfalut",
+      "name": "منفلوط",
+      "shortName": "منفلوط",
+      "type": "district",
+      "governorate": "أسيوط",
+      "primaryColor": "#73D12E",
+      "secondaryColor": "#DBB8F5",
+      "pattern": "hoops"
+    },
+    {
+      "id": "tahta",
+      "name": "طهطا",
+      "shortName": "طهطا",
+      "type": "district",
+      "governorate": "سوهاج",
+      "primaryColor": "#D12EA3",
+      "secondaryColor": "#B8F5C9",
+      "pattern": "stripes"
+    },
+    {
+      "id": "akhmim",
+      "name": "أخميم",
+      "shortName": "أخميم",
+      "type": "district",
+      "governorate": "سوهاج",
+      "primaryColor": "#2ED1D0",
+      "secondaryColor": "#F5B8B8",
+      "pattern": "sash"
+    },
+    {
+      "id": "nag-hammadi",
+      "name": "نجع حمادي",
+      "shortName": "نجع حمادي",
+      "type": "district",
+      "governorate": "قنا",
+      "primaryColor": "#D1A02E",
+      "secondaryColor": "#B8CAF5",
+      "pattern": "halves"
+    },
+    {
+      "id": "qus",
+      "name": "قوص",
+      "shortName": "قوص",
+      "type": "district",
+      "governorate": "قنا",
+      "primaryColor": "#702ED1",
+      "secondaryColor": "#DCF5B8",
+      "pattern": "plain"
+    },
+    {
+      "id": "esna",
+      "name": "إسنا",
+      "shortName": "إسنا",
+      "type": "district",
+      "governorate": "الأقصر",
+      "primaryColor": "#2ED141",
+      "secondaryColor": "#F5B8EE",
+      "pattern": "checker"
+    },
+    {
+      "id": "armant",
+      "name": "أرمنت",
+      "shortName": "أرمنت",
+      "type": "district",
+      "governorate": "الأقصر",
+      "primaryColor": "#D12E4B",
+      "secondaryColor": "#B8F5EA",
+      "pattern": "hoops"
+    },
+    {
+      "id": "kom-ombo",
+      "name": "كوم أمبو",
+      "shortName": "كوم أمبو",
+      "type": "district",
+      "governorate": "أسوان",
+      "primaryColor": "#2E7AD1",
+      "secondaryColor": "#F5D8B8",
+      "pattern": "stripes"
+    },
+    {
+      "id": "edfu",
+      "name": "إدفو",
+      "shortName": "إدفو",
+      "type": "district",
+      "governorate": "أسوان",
+      "primaryColor": "#AAD12E",
+      "secondaryColor": "#C6B8F5",
+      "pattern": "sash"
+    },
+    {
+      "id": "hurghada",
+      "name": "الغردقة",
+      "shortName": "الغردقة",
+      "type": "district",
+      "governorate": "البحر الأحمر",
+      "primaryColor": "#C92ED1",
+      "secondaryColor": "#BBF5B8",
+      "pattern": "halves"
+    },
+    {
+      "id": "safaga",
+      "name": "سفاجا",
+      "shortName": "سفاجا",
+      "type": "district",
+      "governorate": "البحر الأحمر",
+      "primaryColor": "#2ED199",
+      "secondaryColor": "#F5B8CD",
+      "pattern": "plain"
+    },
+    {
+      "id": "kharga",
+      "name": "الخارجة",
+      "shortName": "الخارجة",
+      "type": "district",
+      "governorate": "الوادي الجديد",
+      "primaryColor": "#D1692E",
+      "secondaryColor": "#B8DEF5",
+      "pattern": "checker"
+    },
+    {
+      "id": "dakhla",
+      "name": "الداخلة",
+      "shortName": "الداخلة",
+      "type": "district",
+      "governorate": "الوادي الجديد",
+      "primaryColor": "#3A2ED1",
+      "secondaryColor": "#F0F5B8",
+      "pattern": "hoops"
+    }
+  ]
+}
